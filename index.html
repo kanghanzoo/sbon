@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#151c25">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>스본스도 — K.S.S. 3D 인체 학습 도우미</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="brand"><span class="logo">S</span><div><b>스본스도</b><small>Sbon · Sdo &nbsp;|&nbsp; K.S.S. 3D 인체 &nbsp;<span id="app-ver"></span></small></div></div>
+    <nav id="tabs">
+      <button data-sec="home" class="on">🏠 시작</button>
+      <button data-sec="theory">📘 원리</button>
+      <button data-sec="sbon">🔍 스본</button>
+      <button data-sec="sdo">👐 스도</button>
+      <button data-sec="video">📺 영상</button>
+      <button data-sec="mine">📒 내 공부</button>
+    </nav>
+    <button id="panel-toggle" title="왼쪽 목록 접기/펴기">☰ 목록</button>
+  </header>
+  <aside id="panel"><div id="subnav"></div><div id="panel-body"></div></aside>
+  <main id="view">
+    <button id="layer-btn" title="근육·뼈·신경 켜고 끄기">🧍 레이어</button>
+    <div id="layer-pop"></div>
+    <div id="loading">3D 인체를 만드는 중…</div>
+    <div id="tip"></div>
+    <div id="busy"></div>
+    <div id="derm-legend"></div>
+    <div id="views"></div>
+    <div id="prac"></div>
+  </main>
+  <aside id="info"></aside>
+  <div id="sheet-bar"><button data-sheet="list">☰ 목록</button><button data-sheet="info" class="on">📄 내용</button><span class="grow"></span><button id="views-toggle" title="3D 보는 방향 버튼 보이기">🎥 방향</button><button id="sheet-size" title="아래 칸 크게 · 작게">↕ 크기</button></div>
+</div>
+
+<div id="reader">
+  <div class="r-win">
+    <div class="r-bar">
+      <button id="r-prev">◀</button>
+      <input id="r-page" type="number" min="1">
+      <button id="r-next">▶</button>
+      <span id="r-title"></span>
+      <button id="r-close">✕</button>
+    </div>
+    <div id="r-body">
+      <div id="r-figs"></div>
+      <pre id="r-text"></pre>
+    </div>
+  </div>
+</div>
+
+<div id="pop"><div class="p-win"><button id="pop-close" title="닫기 (Esc)">✕</button><div id="pop-body"></div></div></div>
+
+<script src="assets/book.js"></script>
+<script src="assets/anatomy/landmarks.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
