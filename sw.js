@@ -1,6 +1,6 @@
 // 스본스도 서비스 워커 — 웹(https) 배포에서만 등록됩니다.
 // 앱 파일(html·js·css)은 늘 새것을 먼저 받고(인터넷이 없으면 저장본), 큰 3D 데이터는 한 번 받으면 저장본을 씁니다.
-const VERSION = 'v1.1.0';
+const VERSION = 'v1.2.0';
 const APP = `sbonsdo-app-${VERSION}`;
 const DATA = 'sbonsdo-data-v1';
 
