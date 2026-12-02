@@ -1,4 +1,4 @@
-# 스본스도 — K.S.S. 3D 인체 학습 도우미 (v1.2.0)
+# 스본스도 — K.S.S. 3D 인체 학습 도우미 (v1.3.0)
 
 김세연 선생의 책 「새로 발견된 자연의학의 이론과 실습 K.S.S.」과 유튜브 실습 영상으로
 스본(약한 곳 찾기)·스도(신경 자극)를 배우는 학습용 웹 앱입니다.
@@ -24,6 +24,7 @@
 - 영상: 김세연 선생 유튜브 채널 https://www.youtube.com/@newksns6906 — 영상 요약은 자동 자막을 읽고 정리한 것이라 일부 표현은 추정입니다.
 - 일부 내용: 한국토우본연구회 블로그 https://sbonsdo.tistory.com/ (출처 표시 🏫)
 - 3D 인체 데이터: BodyParts3D, © The Database Center for Life Science, CC Attribution 4.0 International (https://lifesciencedb.jp/bp3d/)
+- 근육·말초신경·혈관 3D: Z-Anatomy (https://github.com/Z-Anatomy), CC BY-SA 4.0 — 앱 좌표에 맞게 줄이고 옮긴 파생 데이터(assets/anatomy/muscle.js·nerve.js·vessel.js)도 같은 CC BY-SA 4.0 조건입니다
 - three.js (MIT License)
 
 ## 꼭 읽어 주세요
