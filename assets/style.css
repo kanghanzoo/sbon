@@ -682,3 +682,54 @@ body.nobook #tabs button[data-tab="book"] { display: none; }
 .mq-ctl .row { align-items: center; gap: 8px; flex-wrap: nowrap; }
 .mq-ctl input[type=range] { flex: 1; accent-color: #ffd23c; }
 .mq-ctl #mq-name { color: #ffd23c; font-weight: 700; margin-bottom: 6px; }
+
+/* 🩺 물리치료 */
+.pt-legend { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 6px 0 8px; font-size: 12px; color: #9aa6b4; }
+.pt-legend i { display: inline-block; font-style: normal; border-radius: 4px; padding: 0 3px; margin-right: 3px; }
+.pt-it { display: flex; align-items: center; gap: 8px; }
+.pt-ty { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 6px; font-size: 13px; flex: none; }
+.pt-about span { color: #6fd3b8; }
+.pt-ctl { background: rgba(47,143,134,.14); border: 1px solid rgba(47,143,134,.45); border-radius: 10px; padding: 8px 10px; margin: 8px 0; }
+.pt-ctl b { display: block; margin-bottom: 6px; }
+#pt-phase.hold { color: #ffd23c; }
+.pt-ctl .row { display: flex; gap: 6px; flex-wrap: wrap; }
+.pt-flags { border-left: 3px solid #e0524a; background: rgba(224,82,74,.08); }
+.pt-flags li { margin: 3px 0; }
+.pt-rule { display: flex; flex-direction: column; gap: 2px; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,.07); }
+.pt-rule b { color: #6fd3b8; }
+.pt-rule span { font-size: 13px; line-height: 1.55; }
+.pt-nav { display: flex; justify-content: space-between; gap: 6px; margin: 10px 0 4px; }
+.pt-home { cursor: pointer; border-left: 3px solid #2f8f86; }
+.pt-home:hover { background: rgba(47,143,134,.12); }
+.ms-tool { font-size: 30px; filter: drop-shadow(0 2px 3px rgba(0,0,0,.6)); pointer-events: none; transform: translateY(-40%); }
+
+.pt-mode { display: flex; gap: 4px; margin: 6px 0; }
+.pt-mode button { flex: 1; padding: 7px 4px; border-radius: 8px; font-size: 13px; }
+.pt-mode button.on { background: #2f8f86; color: #fff; border-color: #2f8f86; }
+.pt-cond { display: flex; justify-content: space-between; align-items: center; }
+.pt-phases { display: flex; flex-direction: column; gap: 8px; margin: 10px 0; }
+.pt-phase { border: 1px solid rgba(47,143,134,.45); border-radius: 10px; padding: 8px 10px; background: rgba(47,143,134,.07); }
+.ph-h { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; margin-bottom: 6px; }
+.ph-h i { font-style: normal; background: #2f8f86; color: #fff; border-radius: 50%; width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; flex: none; }
+.ph-h span { font-size: 12px; color: #9aa6b4; }
+.pt-phase .go.small { margin-top: 6px; font-size: 12px; padding: 5px 10px; }
+
+.rt-list { margin: 8px 0 8px 18px; } .rt-list li { margin: 3px 0; }
+.rt-clock { display: flex; flex-direction: column; align-items: center; margin: 10px 0 6px; }
+.rt-clock b { font-size: 46px; font-variant-numeric: tabular-nums; color: #ffd23c; line-height: 1.1; }
+.rt-clock span { font-size: 13px; color: #9aa6b4; text-align: center; }
+.rt-btns { display: flex; gap: 6px; justify-content: center; margin: 6px 0 10px; }
+.rt-star { width: 100%; margin: 4px 0 6px; border-style: dashed; }
+.rt-star.on { background: rgba(255,210,60,.15); border-color: #ffd23c; color: #ffd23c; }
+.rt-mybtn { width: 100%; margin: 4px 0; }
+.rt-row { display: flex; justify-content: space-between; align-items: center; gap: 6px; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,.07); }
+#pt-phase.small { text-align: center; color: #9aa6b4; }
+/* ➜ 움직임 화살표 · 당김/힘 점 */
+.pt-pull { display: flex; align-items: center; gap: 4px; pointer-events: none; transform: translate(-8px, 0); }
+.pt-pull i { width: 14px; height: 14px; border-radius: 50%; background: #ff2f7a; box-shadow: 0 0 0 0 rgba(255,47,122,.7); animation: ptPull 1.3s ease-out infinite; }
+.pt-pull span { font-size: 12px; font-weight: 700; color: #fff; background: rgba(255,47,122,.85); padding: 1px 6px; border-radius: 8px; }
+.pt-pull.strength i { background: #ffa22f; box-shadow: 0 0 0 0 rgba(255,162,47,.7); animation-name: ptPullS; }
+.pt-pull.strength span { background: rgba(230,130,20,.9); }
+@keyframes ptPull { 0% { box-shadow: 0 0 0 0 rgba(255,47,122,.7); } 100% { box-shadow: 0 0 0 14px rgba(255,47,122,0); } }
+@keyframes ptPullS { 0% { box-shadow: 0 0 0 0 rgba(255,162,47,.7); } 100% { box-shadow: 0 0 0 14px rgba(255,162,47,0); } }
+.voice-btn { min-width: 110px; }
